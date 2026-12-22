@@ -6,7 +6,7 @@ A project is marked **Complete** only after its core deliverables exist and vali
 
 | # | Project | Status | Core focus | Validation |
 |---|---|---|---|---|
-| 1 | [Python Data Quality Profiler](https://github.com/DhruvRajguru/Python-Data-Quality-Profiler) | Implemented; CI result pending | CSV profiling, missingness, duplicates, numeric summaries, JSON export | Unit tests and GitHub Actions workflow committed; awaiting run result |
+| 1 | [Python Data Quality Profiler](https://github.com/DhruvRajguru/Python-Data-Quality-Profiler) | Implemented; CI passed | CSV profiling, missingness, duplicates, numeric summaries, JSON export | Unit tests passed in GitHub Actions: [run #51030427528](https://github.com/DhruvRajguru/Python-Data-Quality-Profiler/actions/runs/51030427528) |
 | 2 | SQL Business Analytics Case Study | Planned | SQL joins, CTEs, window functions, KPI analysis | Not started |
 | 3 | Interactive Analytics Dashboard | Planned | Exploratory analysis and interactive dashboard | Not started |
 | 4 | Supervised ML — Customer Churn | Planned | Preprocessing, baseline, model comparison, leakage-aware evaluation | Not started |
