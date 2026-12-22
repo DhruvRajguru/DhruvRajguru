@@ -2,11 +2,11 @@
 
 Last updated: 2026-12-22
 
-This tracker records real implementation status. A project is marked **Complete** only after its core deliverables exist and its validation has been run successfully.
+A project is marked **Complete** only after its core deliverables exist and validation has run successfully.
 
 | # | Project | Status | Core focus | Validation |
 |---|---|---|---|---|
-| 1 | Python Data Quality Profiler | Implemented; CI validation pending | CSV profiling, missingness, duplicates, numeric summaries, JSON export | Unit tests added; GitHub Actions result not yet available |
+| 1 | [Python Data Quality Profiler](https://github.com/DhruvRajguru/Python-Data-Quality-Profiler) | Implemented; CI result pending | CSV profiling, missingness, duplicates, numeric summaries, JSON export | Unit tests and GitHub Actions workflow committed; awaiting run result |
 | 2 | SQL Business Analytics Case Study | Planned | SQL joins, CTEs, window functions, KPI analysis | Not started |
 | 3 | Interactive Analytics Dashboard | Planned | Exploratory analysis and interactive dashboard | Not started |
 | 4 | Supervised ML — Customer Churn | Planned | Preprocessing, baseline, model comparison, leakage-aware evaluation | Not started |
@@ -16,7 +16,7 @@ This tracker records real implementation status. A project is marked **Complete*
 
 ## Working rules
 
-- Prefer separate repositories if repository-creation capability becomes available. Current connected GitHub tools expose file and Git-data writes but no repository-creation action, so projects are being organized in this existing profile repository.
+- Keep each portfolio project in its own public repository and link it from the profile README.
 - Use public datasets with clear source and licence notes, or label generated examples as synthetic.
 - Never invent performance metrics, dataset provenance, or completed test results.
 - Keep projects small enough to finish, but substantial enough to demonstrate practical skills.
