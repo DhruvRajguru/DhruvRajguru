@@ -32,11 +32,11 @@ A system designed to organize and manage advertisement release activities.
 ### [Reactjs Practice](https://github.com/DhruvRajguru/Reactjs)
 A repository for learning and practicing React development.
 
-## 🧪 Data Science Mini-Projects
+## 🧪 Data Science Portfolio Projects
 
-A growing collection of focused, documented projects covering practical analytics and data science workflows.
+A collection of focused, documented projects covering practical analytics and data science workflows.
 
-1. [Python Data Quality Profiler](projects/01-python-data-quality-profiler/) — CSV profiling, missingness, duplicates, numeric summaries, and JSON reporting.
+1. [Python Data Quality Profiler](https://github.com/DhruvRajguru/Python-Data-Quality-Profiler) — CSV profiling, missingness, duplicates, numeric summaries, and JSON reporting.
 
 More projects will be added as their implementation and validation are completed.
 
