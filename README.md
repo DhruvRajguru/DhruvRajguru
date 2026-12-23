@@ -37,8 +37,9 @@ A repository for learning and practicing React development.
 A collection of focused, documented projects covering practical analytics and data science workflows.
 
 1. [Python Data Quality Profiler](https://github.com/DhruvRajguru/Python-Data-Quality-Profiler) — CSV profiling, missingness, duplicates, numeric summaries, and JSON reporting.
+2. [SQL Business Analytics Case Study](https://github.com/DhruvRajguru/SQL-Business-Analytics) — retail analytics project using the UCI Online Retail dataset; scope and dataset attribution documented, with SQL implementation in progress.
 
-More projects will be added as their implementation and validation are completed.
+Follow the [portfolio progress tracker](projects/PROJECT_PROGRESS.md) for verified project status.
 
 ## 📚 Currently Learning
 
