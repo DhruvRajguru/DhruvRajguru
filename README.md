@@ -1,7 +1,5 @@
 # Hi, I'm Dhruv Rajguru 👋
 
-🌐 **[Visit My Live Portfolio Website](https://dhruvrajguru.github.io/DhruvRajguru/)**
-
 ### M.Sc. Data Science Student | Aspiring Data Analyst | Software & Project Enthusiast
 
 🌐 **[Visit my Live Portfolio Website](https://dhruvrajguru.github.io/DhruvRajguru/)**
