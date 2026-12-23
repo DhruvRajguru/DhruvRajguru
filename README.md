@@ -2,6 +2,8 @@
 
 ### M.Sc. Data Science Student | Aspiring Data Analyst | Software & Project Enthusiast
 
+🌐 **[Visit my Live Portfolio Website](https://dhruvrajguru.github.io/DhruvRajguru/)**
+
 I'm a BCA graduate currently pursuing an M.Sc. in Data Science. I enjoy working with data, building practical software projects, and turning ideas into useful solutions.
 
 - 📊 Interested in data analysis, data management, and visualization
@@ -34,10 +36,8 @@ A repository for learning and practicing React development.
 
 ## 🧪 Data Science Portfolio Projects
 
-A collection of focused, documented projects covering practical analytics and data science workflows.
-
 1. [Python Data Quality Profiler](https://github.com/DhruvRajguru/Python-Data-Quality-Profiler) — CSV profiling, missingness, duplicates, numeric summaries, and JSON reporting.
-2. [SQL Business Analytics Case Study](https://github.com/DhruvRajguru/SQL-Business-Analytics) — retail analytics project using the UCI Online Retail dataset; scope and dataset attribution documented, with SQL implementation in progress.
+2. [SQL Business Analytics Case Study](https://github.com/DhruvRajguru/SQL-Business-Analytics) — retail analytics project using the UCI Online Retail dataset; SQL implementation in progress.
 
 Follow the [portfolio progress tracker](projects/PROJECT_PROGRESS.md) for verified project status.
 
@@ -50,9 +50,10 @@ Follow the [portfolio progress tracker](projects/PROJECT_PROGRESS.md) for verifi
 
 ## 🤝 Connect with Me
 
+- **Portfolio:** [dhruvrajguru.github.io/DhruvRajguru](https://dhruvrajguru.github.io/DhruvRajguru/)
 - **LinkedIn:** [Dhruv Rajguru](https://www.linkedin.com/in/dhruv-rajguru-5a12a52a7/)
 - **Instagram:** [@dhruv__0908](https://www.instagram.com/dhruv__0908/)
-- **Email:** [djrajguru0908@gmail.com](mailto:djrajguru0908@gmail.com)
+- **Email:** [dhruvdj0908@gmail.com](mailto:dhruvdj0908@gmail.com)
 
 ---
 
