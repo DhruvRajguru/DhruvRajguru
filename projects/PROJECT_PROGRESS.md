@@ -1,18 +1,18 @@
 # Data Science Portfolio — Progress Tracker
 
-Last updated: 2026-12-22
+Last updated: 2026-12-23
 
 A project is marked **Complete** only after its core deliverables exist and validation has run successfully.
 
 | # | Project | Status | Core focus | Validation |
 |---|---|---|---|---|
-| 1 | [Python Data Quality Profiler](https://github.com/DhruvRajguru/Python-Data-Quality-Profiler) | Implemented; CI passed | CSV profiling, missingness, duplicates, numeric summaries, JSON export | Unit tests passed in GitHub Actions: [run #51030427528](https://github.com/DhruvRajguru/Python-Data-Quality-Profiler/actions/runs/51030427528) |
-| 2 | SQL Business Analytics Case Study | Planned | SQL joins, CTEs, window functions, KPI analysis | Not started |
-| 3 | Interactive Analytics Dashboard | Planned | Exploratory analysis and interactive dashboard | Not started |
-| 4 | Supervised ML — Customer Churn | Planned | Preprocessing, baseline, model comparison, leakage-aware evaluation | Not started |
-| 5 | Time-Series Forecasting | Planned | Temporal split, naive baseline, forecast evaluation | Not started |
-| 6 | NLP Text Analytics | Planned | Text cleaning, sentiment/classification baseline, error analysis | Not started |
-| 7 | GenAI Document Assistant | Planned | Retrieval-augmented question answering with source grounding and limitations | Not started |
+| 1 | [Python Data Quality Profiler](https://github.com/DhruvRajguru/Python-Data-Quality-Profiler) | Implemented; CI passed | CSV profiling, missingness, duplicates, numeric summaries, JSON export | Unit tests passed in project CI: [run #51030427528](https://github.com/DhruvRajguru/Python-Data-Quality-Profiler/actions/runs/51030427528). Profile-repository integration also passed: [run #51062985448](https://github.com/DhruvRajguru/DhruvRajguru/actions/runs/51062985448). |
+| 2 | [SQL Business Analytics Case Study](https://github.com/DhruvRajguru/SQL-Business-Analytics) | In progress — scope and dataset documented | Retail KPIs, joins, CTEs, window functions, customer/product/country analysis | README and UCI dataset attribution committed; SQL execution and data validation pending |
+| 3 | [Interactive Analytics Dashboard](https://github.com/DhruvRajguru/Data-Visualization-Dashboard) | Planned | Exploratory analysis and interactive dashboard | Not started |
+| 4 | [Supervised ML — Customer Churn](https://github.com/DhruvRajguru/Customer-Churn-Prediction) | Planned | Preprocessing, baseline, model comparison, leakage-aware evaluation | Not started |
+| 5 | [Time-Series Forecasting](https://github.com/DhruvRajguru/Time-Series-Forecasting) | Planned | Temporal split, naive baseline, forecast evaluation | Not started |
+| 6 | [NLP Text Analytics](https://github.com/DhruvRajguru/NLP-Text-Analytics) | Planned | Text cleaning, sentiment/classification baseline, error analysis | Not started |
+| 7 | [GenAI Document Assistant](https://github.com/DhruvRajguru/GenAI-RAG-Project) | Planned | Retrieval-augmented question answering with source grounding and limitations | Not started |
 
 ## Working rules
 
