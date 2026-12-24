@@ -1,13 +1,13 @@
 # Data Science Portfolio — Progress Tracker
 
-Last updated: 2026-12-23
+Last updated: 2026-12-24
 
 A project is marked **Complete** only after its core deliverables exist and validation has run successfully.
 
 | # | Project | Status | Core focus | Validation |
 |---|---|---|---|---|
 | 1 | [Python Data Quality Profiler](https://github.com/DhruvRajguru/Python-Data-Quality-Profiler) | Implemented; CI passed | CSV profiling, missingness, duplicates, numeric summaries, JSON export | Unit tests passed in project CI: [run #51030427528](https://github.com/DhruvRajguru/Python-Data-Quality-Profiler/actions/runs/51030427528). Profile-repository integration also passed: [run #51062985448](https://github.com/DhruvRajguru/DhruvRajguru/actions/runs/51062985448). |
-| 2 | [SQL Business Analytics Case Study](https://github.com/DhruvRajguru/SQL-Business-Analytics) | Implementation milestone 1 committed; source-data validation pending | Python ingestion, DuckDB loading, data-quality checks, sales/customer/product analysis | SQL scripts and runner committed; must run against the original UCI workbook before reporting results |
+| 2 | [SQL Business Analytics Case Study](https://github.com/DhruvRajguru/SQL-Business-Analytics) | Preparation unit tests added; source-data validation pending | Python ingestion, DuckDB loading, data-quality checks, sales/customer/product analysis | 3 preparation tests passed in a local check; original UCI workbook and SQL execution still pending |
 | 3 | [Interactive Analytics Dashboard](https://github.com/DhruvRajguru/Data-Visualization-Dashboard) | Planned | Exploratory analysis and interactive dashboard | Not started |
 | 4 | [Supervised ML — Customer Churn](https://github.com/DhruvRajguru/Customer-Churn-Prediction) | Planned | Preprocessing, baseline, model comparison, leakage-aware evaluation | Not started |
 | 5 | [Time-Series Forecasting](https://github.com/DhruvRajguru/Time-Series-Forecasting) | Planned | Temporal split, naive baseline, forecast evaluation | Not started |
