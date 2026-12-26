@@ -37,7 +37,7 @@ A repository for learning and practicing React development.
 ## 🧪 Data Science Portfolio Projects
 
 1. [Python Data Quality Profiler](https://github.com/DhruvRajguru/Python-Data-Quality-Profiler) — CSV profiling, missingness, duplicates, numeric summaries, and JSON reporting.
-2. [SQL Business Analytics Case Study](https://github.com/DhruvRajguru/SQL-Business-Analytics) — retail analytics project using the UCI Online Retail dataset; SQL implementation in progress.
+2. [SQL Business Analytics Case Study](https://github.com/DhruvRajguru/SQL-Business-Analytics) — retail analytics using the UCI Online Retail dataset; preparation unit tests now pass in GitHub Actions. Original source-data validation and end-to-end SQL execution are still pending.
 
 Follow the [portfolio progress tracker](projects/PROJECT_PROGRESS.md) for verified project status.
 
